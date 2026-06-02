@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maribeth Yncierto | Insurance Advisor</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#001B4F,#003C8F);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.card{
+width:100%;
+max-width:420px;
+background:#ffffff;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.cover{
+background:linear-gradient(135deg,#001B4F,#003C8F);
+height:170px;
+position:relative;
+}
+
+.profile{
+width:130px;
+height:130px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+position:absolute;
+left:50%;
+bottom:-65px;
+transform:translateX(-50%);
+}
+
+.content{
+padding:85px 25px 25px;
+text-align:center;
+}
+
+.name{
+font-size:28px;
+font-weight:700;
+color:#001B4F;
+}
+
+.title{
+color:#D4AF37;
+font-weight:600;
+margin-top:5px;
+}
+
+.company{
+font-size:14px;
+color:#666;
+margin-top:8px;
+}
+
+.tagline{
+margin-top:15px;
+font-size:14px;
+color:#555;
+line-height:1.6;
+}
+
+.badge{
+display:inline-block;
+background:#D4AF37;
+color:white;
+padding:8px 15px;
+border-radius:30px;
+margin-top:15px;
+font-size:12px;
+font-weight:600;
+}
+
+.btn{
+display:block;
+text-decoration:none;
+padding:14px;
+margin-top:12px;
+border-radius:12px;
+font-weight:600;
+transition:.3s;
+}
+
+.call{
+background:#001B4F;
+color:white;
+}
+
+.messenger{
+background:#0084FF;
+color:white;
+}
+
+.facebook{
+background:#1877F2;
+color:white;
+}
+
+.quote{
+background:#D4AF37;
+color:white;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
+
+.footer{
+text-align:center;
+padding:20px;
+font-size:12px;
+color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="cover">
+
+<!-- Replace profile.jpg with your photo -->
+<img src="profile.jpg" class="profile">
+
+</div>
+
+<div class="content">
+
+<div class="name">
+Maribeth Yncierto
+</div>
+
+<div class="title">
+Licensed Life & Health Insurance Advisor
+</div>
+
+<div class="company">
+Asahi Seimei
+</div>
+
+<div class="badge">
+✔ Certified Insurance Consultant
+</div>
+
+<div class="tagline">
+Helping families protect their future through Life Insurance, Health Protection, Critical Illness Coverage, and Financial Planning.
+</div>
+
+<a href="tel:+81XXXXXXXXXX" class="btn call">
+📞 Call Me
+</a>
+
+<a href="https://m.me/YOURMESSENGERLINK" class="btn messenger">
+💬 Chat on Messenger
+</a>
+
+<a href="https://www.facebook.com/profile.php?id=100034643061415" class="btn facebook">
+📘 Facebook Profile
+</a>
+
+
+<a href="https://www.instagram.com/maribeth_protectsfilipinojp/" class="btn Instagram">
+ Instagram Profile
+</a>
+
+<a href="https://docs.google.com/forms/d/12Hqt1-bowHRda5L555HFplt81D5gqf4g-637fDex4dg/edit" class="btn quote">
+📝 Request Free Quote
+</a>
+
+</div>
+
+<div class="footer">
+Protect Today • Secure Tomorrow
+</div>
+
+</div>
+
+</body>
+</html>
